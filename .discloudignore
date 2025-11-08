@@ -1,0 +1,56 @@
+# Arquivos e pastas ignorados pelo Discloud
+
+# Dependências (serão instaladas automaticamente)
+node_modules/
+
+# Arquivos de configuração local
+.env
+.env.local
+.env.*.local
+
+# Arquivos de log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Arquivos de documentação (opcional)
+README.md
+*.md
+RESUMO_*.md
+LINK_*.txt
+ADICIONAR_*.txt
+ENV_EXAMPLE.txt
+
+# Arquivos de teste
+test-connection.js
+test/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Arquivos de build
+build/
+dist/
+

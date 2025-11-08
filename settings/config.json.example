@@ -1,0 +1,43 @@
+{
+  "token": "SEU_TOKEN_AQUI",
+
+  "status": "AutoSport Norte - Atlantis",
+  "red": "#ba34ad",
+  "green": "#ba34ad",
+
+  "guildID": "1267958667408314468",
+
+  "permCommand": {
+    "allowedRoles": ["1361409859869868404"]
+  },
+  
+  "ticket": {
+      "CategoriaSup": "1367717317756194847",
+      "CategoriaVip": "1367717317756194847",
+      "CategoriaDenuncia": "1367717317756194847",
+      "CategoriaRevisaoPunicao": "1367717317756194847",
+      "CategoriaDenuncieStaff": "1367717317756194847",
+
+      "CategoriaAparece": ["1361465249303232673"],
+
+      "logsTranscript": "1367708547864858644",
+      "logsTicketsAssumidos": "1367708547864858644",
+      
+      "CargoVipsDonate": ["1367720908118167632"],
+      "CargoDenunciaStaff": ["1367720908118167632"],
+      "CargoRevisarPunicao": ["1367720908118167632"],
+      "CargosSuporte": ["1367720908118167632"], 
+      "CargosVerTicket": ["1367720908118167632"],
+
+
+      "EmojiChamar_Membro": "🔔",
+      "EmojiAdicionar_Membro": "➕",
+      "EmojiRemover_Membro": "➖",
+      "EmojiMover_Ticket": "🔂",
+      "EmojiTrocar_Nome_Canal": "📝",
+      "EmojiSair_ou_Cancelar": "🛑",
+      "EmojiAssumir": "👋",
+      "EmojiFinalizar_Ticket": "❌"
+  }
+}
+
